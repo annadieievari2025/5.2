@@ -1,0 +1,49 @@
+﻿  UnitTest1.cpp
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.h(21,28): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(48,9): warning C4297: 'Fuzzy::inverse2': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(48,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(54,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(64,9): warning C4297: 'Fuzzy::inverse4': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(64,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(72,9): warning C4297: 'Fuzzy::inverse5': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(72,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(74,9): warning C4297: 'Fuzzy::inverse5': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(74,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(76,9): warning C4297: 'Fuzzy::inverse5': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(76,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(84,9): warning C4297: 'Fuzzy::inverse6': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(84,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(86,9): warning C4297: 'Fuzzy::inverse6': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(86,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(88,9): warning C4297: 'Fuzzy::inverse6': function assumed not to throw an exception but does
+  (compiling source file '/UnitTest1.cpp')
+      C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\Fuzzy.cpp(88,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+     Creating library C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\x64\Debug\UnitTest1.lib and object C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.2\5.2\x64\Debug\UnitTest1.dll
